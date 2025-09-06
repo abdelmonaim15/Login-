@@ -11,7 +11,7 @@ const Login = () => {
      
 
       {/* Tap controls */}
-      <div className='relative flex h-12 border border-gray-300 rounded-full overflow-hidden'>
+      <div className='relative flex h-12 border border-gray-300 rounded-full overflow-hidden mb-3'>
         <button onClick={() => setIsLoginmode(true)} className={`w-1/2 text-lg font-medium transition-all z-10 ${isLoginmode ? "text-white" : "text-black"}`}> Login </button>
         <button onClick={() => setIsLoginmode(false)} className={`w-1/2 text-lg font-medium transition-all z-10 ${!isLoginmode ? "text-white" : "text-black"}`}> Sign up </button>
         <div className={`absolute top-0 h-full rounded-full w-1/2 bg-gradient-to-r from-blue-700 via-cyan-600 to-cyan-200 ${isLoginmode ? "left-0" : "left-1/2"}`}></div>
