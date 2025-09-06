@@ -24,13 +24,23 @@ const Login = () => {
 
             {/* shared input field */}
 
-            <input type="email" placeholder="Email Adress" required className='w-full p-3 border-b-2 border-gray-300 outline-none focus:border-cyan-300 placeholder-gray-300'/>
-            <input type="password" placeholder="Password" required className='w-full p-3 border-b-2 border-gray-300 outline-none focus:border-cyan-300 placeholder-gray-300'/>
+            <input type="email" 
+                   placeholder="Email Adress" required 
+                   className='w-full p-3 border-b-2 border-gray-300 outline-none
+                              focus:border-cyan-300 placeholder-gray-300'/>
+            <input type="password" 
+                   placeholder="Password" 
+                   className='w-full p-3 border-b-2 border-gray-300 outline-none focus:border-cyan-300 placeholder-gray-300'
+                   required 
+            />
 
             {/* Sign Up field */}
 
             {!isLoginmode && (
-                <input type="password" placeholder="Confirm Password" required className='w-full p-3 border-b-2 border-gray-300 outline-none focus:border-cyan-300 placeholder-gray-300'/>
+                <input type="password" 
+                       placeholder="Confirm Password" 
+                       required className='w-full p-3 border-b-2 border-gray-300 outline-none focus:border-cyan-300 placeholder-gray-300'
+                />
             )}
 
             {/* Forget password for login */}
